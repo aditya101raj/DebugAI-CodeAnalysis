@@ -1,0 +1,13 @@
+{
+  "name": "debugai-v2-syntax-parser",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "main": "js_syntax_checker.cjs",
+  "scripts": {},
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@babel/parser": "^7.29.15"
+  }
+}
