@@ -311,7 +311,7 @@ export default function App() {
           </div>
         </section>
       </main>
-      <footer><span className="footer-label">TEAM DEBUGAI</span><strong>Aditya Raj</strong><i>•</i><span>Purva Kushwaha</span><i>•</i><span>Abhishek Kumar</span><i>•</i><span>Amit Sharma</span></footer>
+      <footer><p className="footer-tagline">DEBUGAI <i>•</i> CODE ANALYSIS THAT NEVER EXECUTES YOUR SOURCE</p><div className="team-credits" aria-label="DebugAI team"><article><b>⌘</b><strong>Aditya Raj</strong><span>PROJECT &amp; AI</span></article><article><b>◌</b><strong>Purva Kushwaha</strong><span>UI / UX</span></article><article><b>⌁</b><strong>Abhishek Kumar</strong><span>BACKEND / LOGIC</span></article><article><b>↗</b><strong>Amit Sharma</strong><span>TESTING / RESEARCH</span></article></div></footer>
     </div>
   );
 }

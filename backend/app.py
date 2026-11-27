@@ -35,7 +35,7 @@ def _contains_likely_secret(value):
     if not isinstance(value, str):
         return False
     patterns = (
-        r"\b(?:gsk|sk|pk)_[A-Za-z0-9_-]{16,}\b",
+        r"\b(?:gsk|sk|pk)_[A-Za-z0-9_-]*\b",
         r"\bAKIA[0-9A-Z]{16}\b",
         r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----",
     )
