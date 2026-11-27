@@ -311,7 +311,7 @@ export default function App() {
           </div>
         </section>
       </main>
-      <footer>DEBUGAI <span>•</span> CODE ANALYSIS THAT NEVER EXECUTES YOUR SOURCE</footer>
+      <footer><span className="footer-label">TEAM DEBUGAI</span><strong>Aditya Raj</strong><i>•</i><span>Purva Kushwaha</span><i>•</i><span>Abhishek Kumar</span><i>•</i><span>Amit Sharma</span></footer>
     </div>
   );
 }
